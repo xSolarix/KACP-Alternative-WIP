@@ -158,12 +158,40 @@ function Nav() {
   )
 }
 
-function Footer () {
-  // Temporary Footer Component
+function Footer() {
   return (
     <footer className="site-footer">
-      Add Content Here<br />
-       - Peregrine
+      <p>
+        <strong>KACL</strong> — Open-source community coding platform (MIT License).
+      </p>
+      <p>
+        <a
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub Repository
+        </a>
+        {' · '}
+        <a
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Community Guidelines
+        </a>
+        {' · '}
+        <a
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Report an Issue
+        </a>
+      </p>
+      <p className="footer-disclaimer">
+        Independent community project. Not affiliated with or endorsed by Khan Academy.
+      </p>
     </footer>
   );
 }
